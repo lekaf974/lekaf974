@@ -116,6 +116,7 @@
 ---
 
 - **meshery**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2026-01-01..2026-12-31+org%3Ameshery&type=pullrequests
+- **meshery-extensions**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2026-01-01..2026-12-31+org%3Ameshery-extensions&type=pullrequests
 - **metal3-io**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2026-01-01..2026-12-31+org%3Amesehry-extensions&type=pullrequests
 - **score-spec**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2026-01-01..2026-12-31+org%3Ascore-spec&type=pullrequests
 
@@ -149,6 +150,7 @@
 ---
 
 - **meshery**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2025-01-01..2025-12-31+org%3Ameshery&type=pullrequests
+- **meshery-extensions**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2025-01-01..2025-12-31+org%3Ameshery-extensions&type=pullrequests
 - **metal3-io**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2025-01-01..2025-12-31+org%3Ametal3-io&type=pullrequests
 - **score-spec**: https://github.com/search?q=author%3Alekaf974+type%3Apr+created%3A2025-01-01..2025-12-31+org%3Ascore-spec&type=pullrequests
 
